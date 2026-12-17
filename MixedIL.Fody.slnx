@@ -25,7 +25,6 @@
     <File Path="src/Directory.Build.props" />
     <File Path="src/LocalInclude.props" />
     <File Path="src/LocalWeaver.props" />
-    <File Path="src/MoreFodyHelpers.props" />
     <Project Path="src/MixedIL.Fody/MixedIL.Fody.csproj" />
     <Project Path="src/MixedIL/MixedIL.csproj">
       <BuildDependency Project="src/MixedIL.Fody/MixedIL.Fody.csproj" />
